@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio Débora Reis</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background-color:#f4f6f9;
+color:#333;
+line-height:1.6;
+}
+
+h2{
+font-size:1.6rem;
+color:#333;
+margin-bottom:20px;
+text-align:center;
+}
+
+h3{
+font-size:1.2rem;
+color:#2d89ef;
+margin-bottom:10px;
+}
+
+
+header{
+background-color:#607d8b;
+color:white;
+padding:40px 20px;
+text-align:center;
+border-radius:0 0 8px 8px;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+header img{
+width:100px;
+height:100px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+border:2px solid white;
+}
+
+header h1{
+font-size:2.2rem;
+margin-bottom:10px;
+}
+
+header p{
+font-size:1rem;
+opacity:0.9;
+}
+
+header a{
+color: white;
+text-decoration: none;
+font-size: 0.9rem;
+border-bottom: 1px solid white;
+padding-bottom: 2px;
+transition: 0.2s;
+}
+
+header a:hover{
+opacity: 0.8;
+}
+.container{
+max-width:1000px;
+margin:40px auto;
+padding:0 20px;
+}
+
+
+
+section{
+margin-bottom:50px;
+}
+
+section h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+
+
+.about p{
+text-align:center;
+max-width:650px;
+margin:auto;
+}
+
+
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:white;
+border-radius:8px;
+padding:20px;
+box-shadow:0 3px 10px rgba(0,0,0,0.05);
+transition:transform .2s,box-shadow .2s;
+}
+
+.project-card:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.project-card h3{
+font-size:1.2rem;
+margin-bottom:10px;
+color:#2d89ef;
+}
+
+.project-card p{
+font-size:0.95rem;
+opacity:0.85;
+}
+
+.project-card .techs{
+margin-top:10px;
+font-size:0.85rem;
+color:#555;
+}
+
+.project-card a{
+display:inline-block;
+margin-top:12px;
+text-decoration:none;
+color:white;
+background:#2d89ef;
+padding:6px 12px;
+border-radius:4px;
+font-size:0.9rem;
+transition:background .2s;
+}
+
+.project-card a:hover{
+background:#1f6fd1;
+}
+
+
+
+
+
+.skills-group{
+display:flex;
+flex-direction:column;
+gap:30px;
+margin-top:30px;
+}
+
+.skills-column{
+text-align:left;
+}
+
+.skills-column h3{
+margin-bottom:10px;
+font-size:1rem;
+color:#444;
+}
+
+.courses{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+}
+
+.course-card{
+background:white;
+border-radius:6px;
+padding:8px 14px;
+font-size:0.9rem;
+box-shadow:0 2px 6px rgba(0,0,0,0.05);
+transition:transform 0.2s, box-shadow 0.2s;
+}
+
+.course-card:hover{
+transform:translateY(-3px);
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+
+
+footer{
+text-align:center;
+margin:50px 0 20px;
+font-size:0.85rem;
+color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="Foto Perfil.jpeg" alt="Foto de Débora Reis">
+
+<h1>Débora Reis</h1>
+
+<p>
+Front-End Developer em formação | Estudante de Análise e Desenvolvimento de Sistemas
+</p>
+<p>
+   <a href="https://github.com/Deborareis94" target="_blank">GitHub</a>
+</p>
+
+</header>
+
+<div class="container">
+
+<section class="about">
+
+<h2>Sobre Mim</h2>
+
+<p>
+Sou estudante de Análise e Desenvolvimento de Sistemas com foco em desenvolvimento Front-End.
+Tenho interesse em criar interfaces web intuitivas e funcionais utilizando JavaScript e React.
+</p>
+
+</section>
+
+<section>
+
+<h2>Meus Projetos</h2>
+
+<div class="projects">
+
+<div class="project-card">
+
+<h3>Cadastro de Clientes</h3>
+
+<p>
+Sistema completo de cadastro, consulta, edição e exclusão de clientes com persistência de dados.
+</p>
+
+<div class="techs">
+Tecnologias: Node.js, Express, MySQL, CRUD, Rotas REST, Fetch API
+</div>
+
+<a href="#">Ver Projeto</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>Banco Digital</h3>
+
+<p>
+Simulação de conta digital com interface interativa, permitindo registro de usuários, depósitos e saques diretamente no navegador.
+</p>
+
+<div class="techs">
+Tecnologias: HTML, CSS, JavaScript
+</div>
+
+<a href="#">Ver Projeto</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="skills">
+
+<h2>Tecnologias e Conhecimentos</h2>
+
+<div class="skills-group">
+
+<div class="skills-column">
+
+<h3>Tecnologias</h3>
+
+<div class="courses">
+
+<div class="course-card">HTML</div>
+<div class="course-card">CSS</div>
+<div class="course-card">JavaScript</div>
+<div class="course-card">React</div>
+
+</div>
+
+</div>
+
+<div class="skills-column">
+
+<h3>Ferramentas</h3>
+
+<div class="courses">
+
+<div class="course-card">VS Code</div>
+<div class="course-card">Git</div>
+<div class="course-card">GitHub</div>
+
+</div>
+
+</div>
+
+<div class="skills-column">
+
+<h3>Conhecimentos</h3>
+
+<div class="courses">
+
+<div class="course-card">Lógica de Programação</div>
+<div class="course-card">Algoritmos</div>
+<div class="course-card">Banco de Dados Relacionais (MySQL)</div>
+<div class="course-card">APIs REST</div>
+<div class="course-card">Node.js</div>
+<div class="course-card">Express</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+© 2026 Débora Reis. Todos os direitos reservados.
+
+</footer>
+
+</body>
+</html>
