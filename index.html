@@ -9,7 +9,6 @@
 
 <style>
 
-
 *{
 margin:0;
 padding:0;
@@ -29,13 +28,6 @@ color:#333;
 margin-bottom:20px;
 text-align:center;
 }
-
-h3{
-font-size:1.2rem;
-color:#2d89ef;
-margin-bottom:10px;
-}
-
 
 header{
 background-color:#607d8b;
@@ -68,24 +60,23 @@ opacity:0.9;
 }
 
 header a{
-color: white;
-text-decoration: none;
-font-size: 0.9rem;
-border-bottom: 1px solid white;
-padding-bottom: 2px;
-transition: 0.2s;
+color:white;
+text-decoration:none;
+font-size:0.9rem;
+border-bottom:1px solid white;
+padding-bottom:2px;
+transition:0.2s;
 }
 
 header a:hover{
-opacity: 0.8;
+opacity:0.8;
 }
+
 .container{
 max-width:1000px;
 margin:40px auto;
 padding:0 20px;
 }
-
-
 
 section{
 margin-bottom:50px;
@@ -94,9 +85,8 @@ margin-bottom:50px;
 section h2{
 text-align:center;
 margin-bottom:20px;
+color:#333;
 }
-
-
 
 .about p{
 text-align:center;
@@ -104,12 +94,11 @@ max-width:650px;
 margin:auto;
 }
 
-
-
 .projects{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
 gap:25px;
+align-items:stretch;
 }
 
 .project-card{
@@ -118,6 +107,9 @@ border-radius:8px;
 padding:20px;
 box-shadow:0 3px 10px rgba(0,0,0,0.05);
 transition:transform .2s,box-shadow .2s;
+display:flex;
+flex-direction:column;
+height:100%;
 }
 
 .project-card:hover{
@@ -125,21 +117,47 @@ transform:translateY(-5px);
 box-shadow:0 8px 20px rgba(0,0,0,0.1);
 }
 
+/* ✔️ TÍTULO DO PROJETO DESTACADO */
 .project-card h3{
 font-size:1.2rem;
 margin-bottom:10px;
-color:#2d89ef;
+color:#607d8b;
+font-weight:600;
 }
 
+/* ✔️ DESCRIÇÃO */
 .project-card p{
 font-size:0.95rem;
-opacity:0.85;
+color:#4a4a4a;
+flex-grow:1;
 }
 
+/* ✔️ TECNOLOGIAS */
 .project-card .techs{
 margin-top:10px;
 font-size:0.85rem;
-color:#555;
+color:#6b6b6b;
+}
+
+.video-container{
+margin-top:12px;
+border-radius:8px;
+overflow:hidden;
+aspect-ratio:16/9;
+background:#607d8b15;
+display:flex;
+align-items:center;
+justify-content:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.08);
+border:1px solid rgba(96,125,139,0.2);
+}
+
+.video-container video{
+width:100%;
+height:100%;
+object-fit:contain;
+background:#000;
+display:block;
 }
 
 .project-card a{
@@ -147,30 +165,23 @@ display:inline-block;
 margin-top:12px;
 text-decoration:none;
 color:white;
-background:#2d89ef;
+background:#607d8b;
 padding:6px 12px;
 border-radius:4px;
 font-size:0.9rem;
-transition:background .2s;
+transition:0.2s;
+text-align:center;
 }
 
 .project-card a:hover{
-background:#1f6fd1;
+background:#455a64;
 }
-
-
-
-
 
 .skills-group{
 display:flex;
 flex-direction:column;
 gap:30px;
 margin-top:30px;
-}
-
-.skills-column{
-text-align:left;
 }
 
 .skills-column h3{
@@ -191,15 +202,7 @@ border-radius:6px;
 padding:8px 14px;
 font-size:0.9rem;
 box-shadow:0 2px 6px rgba(0,0,0,0.05);
-transition:transform 0.2s, box-shadow 0.2s;
 }
-
-.course-card:hover{
-transform:translateY(-3px);
-box-shadow:0 6px 15px rgba(0,0,0,0.1);
-}
-
-
 
 footer{
 text-align:center;
@@ -219,11 +222,10 @@ color:#777;
 
 <h1>Débora Reis</h1>
 
+<p>Desenvolvedora Web em formação | Estudante de Análise e Desenvolvimento de Sistemas</p>
+
 <p>
-Front-End Developer em formação | Estudante de Análise e Desenvolvimento de Sistemas
-</p>
-<p>
-   <a href="https://github.com/Deborareis94" target="_blank">GitHub</a>
+<a href="https://github.com/Deborareis94" target="_blank">GitHub</a>
 </p>
 
 </header>
@@ -235,8 +237,8 @@ Front-End Developer em formação | Estudante de Análise e Desenvolvimento de S
 <h2>Sobre Mim</h2>
 
 <p>
-Sou estudante de Análise e Desenvolvimento de Sistemas com foco em desenvolvimento Front-End.
-Tenho interesse em criar interfaces web intuitivas e funcionais utilizando JavaScript e React.
+Sou estudante de Análise e Desenvolvimento de Sistemas com foco em desenvolvimento Web.
+Evoluindo de Front-end para Full Stack, com foco em aplicações funcionais e escaláveis.
 </p>
 
 </section>
@@ -249,33 +251,67 @@ Tenho interesse em criar interfaces web intuitivas e funcionais utilizando JavaS
 
 <div class="project-card">
 
-<h3>Cadastro de Clientes</h3>
+<h3>Dashboard de Vendas</h3>
 
 <p>
-Sistema completo de cadastro, consulta, edição e exclusão de clientes com persistência de dados.
+Sistema full stack para gestão de vendas, controle de estoque e cálculo de faturamento com atualização automática.
 </p>
 
 <div class="techs">
-Tecnologias: Node.js, Express, MySQL, CRUD, Rotas REST, Fetch API
+React · Node.js · Express · MySQL · Tailwind CSS · API REST
 </div>
 
-<a href="#">Ver Projeto</a>
+<div class="video-container">
+<video controls>
+<source src="video/dashboard.mp4" type="video/mp4">
+</video>
+</div>
+
+<a href="video/dashboard.mp4" target="_blank">Ver vídeo</a>
 
 </div>
 
 <div class="project-card">
 
-<h3>Banco Digital</h3>
+<h3>Sistema de Cadastro de Clientes</h3>
 
 <p>
-Simulação de conta digital com interface interativa, permitindo registro de usuários, depósitos e saques diretamente no navegador.
+Aplicação com CRUD completo, integração com banco de dados e persistência de informações.
 </p>
 
 <div class="techs">
-Tecnologias: HTML, CSS, JavaScript
+Node.js · Express · MySQL · JavaScript
 </div>
 
-<a href="#">Ver Projeto</a>
+<div class="video-container">
+<video controls>
+<source src="video/cadastro.mp4" type="video/mp4">
+</video>
+</div>
+
+<a href="video/cadastro.mp4" target="_blank">Ver vídeo</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>Simulador de Banco Digital</h3>
+
+<p>
+Sistema front-end com simulação de conta digital e operações básicas em JavaScript.
+</p>
+
+<div class="techs">
+HTML · CSS · JavaScript
+</div>
+
+<div class="video-container">
+<video controls>
+<source src="video/simulador.mp4" type="video/mp4">
+</video>
+</div>
+
+<a href="video/simulador.mp4" target="_blank">Ver vídeo</a>
 
 </div>
 
@@ -294,12 +330,11 @@ Tecnologias: HTML, CSS, JavaScript
 <h3>Tecnologias</h3>
 
 <div class="courses">
-
 <div class="course-card">HTML</div>
 <div class="course-card">CSS</div>
 <div class="course-card">JavaScript</div>
 <div class="course-card">React</div>
-
+<div class="course-card">Tailwind CSS</div>
 </div>
 
 </div>
@@ -309,11 +344,9 @@ Tecnologias: HTML, CSS, JavaScript
 <h3>Ferramentas</h3>
 
 <div class="courses">
-
 <div class="course-card">VS Code</div>
 <div class="course-card">Git</div>
 <div class="course-card">GitHub</div>
-
 </div>
 
 </div>
@@ -323,14 +356,12 @@ Tecnologias: HTML, CSS, JavaScript
 <h3>Conhecimentos</h3>
 
 <div class="courses">
-
 <div class="course-card">Lógica de Programação</div>
 <div class="course-card">Algoritmos</div>
-<div class="course-card">Banco de Dados Relacionais (MySQL)</div>
+<div class="course-card">Banco de Dados</div>
 <div class="course-card">APIs REST</div>
 <div class="course-card">Node.js</div>
 <div class="course-card">Express</div>
-
 </div>
 
 </div>
@@ -342,10 +373,7 @@ Tecnologias: HTML, CSS, JavaScript
 </div>
 
 <footer>
-
-© 2026 Débora Reis. Todos os direitos reservados.
-
-</footer>
+© 2026 Débora Reis
 
 </body>
 </html>
